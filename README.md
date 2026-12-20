@@ -12,7 +12,8 @@
 <p align="center">
   <a href="https://github.com/Sairanyx/VAL/actions/workflows/check.yml"><img src="https://img.shields.io/github/actions/workflow/status/Sairanyx/VAL/check.yml?branch=main&label=CI&logo=github&logoColor=white&labelColor=322E93&color=5423DB" alt="CI status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-5423DB?labelColor=322E93" alt="License: MIT"></a>
-  <img src="https://img.shields.io/badge/Since_AI_2026-4th_place-A8459B?labelColor=322E93" alt="Since AI 2026: 4th place">
+  <img src="https://img.shields.io/badge/Since_AI_2026-4th_overall-A8459B?labelColor=322E93" alt="Since AI 2026: 4th overall">
+  <img src="https://img.shields.io/badge/Valmet_challenge-2nd_place-A8459B?labelColor=322E93" alt="Valmet challenge: 2nd place">
   <img src="https://img.shields.io/badge/side_challenge-Best_Use_of_Entire-A8459B?labelColor=322E93" alt="Side challenge won: Best Use of Entire">
   <img src="https://img.shields.io/badge/built_at-Since_AI_2026%2C_Turku-5423DB?labelColor=322E93" alt="Built at Since AI 2026, Turku">
 </p>
@@ -22,7 +23,11 @@
 > and data.
 
 Team Newbies, Since AI Hackathon 2026, for Valmet's Industrial Metaverse challenge.
-**4th place**, one point out of 100 behind third, and winner of the **Best Use of Entire** side challenge.
+
+**Results**
+- **4th overall**, one point out of 100 behind third and five behind the winner.
+- **2nd in the Valmet challenge**, behind the team that won the whole hackathon.
+- **Winner of the Best Use of Entire** side challenge.
 
 ```bash
 make demo   # downloads, sets up and starts everything; needs git, make and uv on Linux

@@ -22,7 +22,7 @@
 > and data.
 
 Team Newbies, Since AI Hackathon 2026, for Valmet's Industrial Metaverse challenge.
-**4th place**, and winner of the **Best Use of Entire** side challenge.
+**4th place**, one point out of 100 behind third, and winner of the **Best Use of Entire** side challenge.
 
 ```bash
 make demo   # downloads, sets up and starts everything; needs git, make and uv on Linux

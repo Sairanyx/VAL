@@ -9,11 +9,20 @@
 
 <h1 align="center">VAL: Valmet Asset Locator</h1>
 
+<p align="center">
+  <a href="https://github.com/Sairanyx/VAL/actions/workflows/check.yml"><img src="https://img.shields.io/github/actions/workflow/status/Sairanyx/VAL/check.yml?branch=main&label=CI&logo=github&logoColor=white&labelColor=322E93&color=5423DB" alt="CI status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-5423DB?labelColor=322E93" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/Since_AI_2026-4th_place-A8459B?labelColor=322E93" alt="Since AI 2026: 4th place">
+  <img src="https://img.shields.io/badge/side_challenge-Best_Use_of_Entire-A8459B?labelColor=322E93" alt="Side challenge won: Best Use of Entire">
+  <img src="https://img.shields.io/badge/built_at-Since_AI_2026%2C_Turku-5423DB?labelColor=322E93" alt="Built at Since AI 2026, Turku">
+</p>
+
 > VAL turns a 3D scan of a plant room into a digital twin. Its assistant, Val, finds the equipment
 > that needs attention, guides you to it safely, and explains the fault from the plant's own records
 > and data.
 
 Team Newbies, Since AI Hackathon 2026, for Valmet's Industrial Metaverse challenge.
+**4th place**, and winner of the **Best Use of Entire** side challenge.
 
 ```bash
 make demo   # downloads, sets up and starts everything; needs git, make and uv on Linux
@@ -186,3 +195,7 @@ Viktor Trilar, Oleksandr Yakovlev, Eduard Rednic, Hannu Kiviranta, Benjamin Sund
 ## Pre-existing work
 The setup in the first commits was made before the event. Everything after was built at Since AI 2026.
 Experiments on Roihu reused Python environments and model weights installed before the event.
+
+## License
+The code is under the [MIT License](LICENSE). It does not cover Valmet's scan, records and documents, or
+the Valmet and Since AI logos, which belong to their owners. The libraries in `web/vendor` keep their own licenses.

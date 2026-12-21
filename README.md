@@ -202,3 +202,7 @@ Experiments on Roihu reused Python environments and model weights installed befo
 ## License
 The code is under the [MIT License](LICENSE). It does not cover Valmet's scan, records and documents, or
 the Valmet and Since AI logos, which belong to their owners. The libraries in `web/vendor` keep their own licenses.
+
+---
+
+Part of my portfolio. More projects and my studies: [journey-to-ai-robotics](https://github.com/Sairanyx/journey-to-ai-robotics)
